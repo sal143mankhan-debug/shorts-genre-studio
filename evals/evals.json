@@ -1,0 +1,22 @@
+{
+  "skill": "shorts-genre-studio",
+  "test_cases": [
+    {
+      "name": "finance_short",
+      "input": "Turn this finance script into a YouTube Short with calm b-roll and clean cards.",
+      "assertions": [
+        "Output uses GENRE SHORT template",
+        "Genre is Finance / explainer",
+        "QA section present with pass/fail/planned items"
+      ]
+    },
+    {
+      "name": "no_source",
+      "input": "Make me a comedy short",
+      "assertions": [
+        "Asks for the source and stops",
+        "Does not invent a topic"
+      ]
+    }
+  ]
+}
