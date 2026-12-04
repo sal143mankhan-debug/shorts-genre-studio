@@ -1,0 +1,10 @@
+{
+  "skill": "shorts-genre-studio",
+  "test_cases": [
+    {"input": "make a YouTube short from this script with mixed media", "should_trigger": true},
+    {"input": "build a tech genre short using clips and graphics", "should_trigger": true},
+    {"input": "create a fitness transformation short with motion graphics", "should_trigger": true},
+    {"input": "write a README for this project", "should_trigger": false},
+    {"input": "make a long 10 minute video chain", "should_trigger": false}
+  ]
+}
